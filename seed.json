@@ -1,0 +1,24 @@
+[
+  {
+    "_id": "proyecto-seed-1",
+    "_type": "proyecto",
+    "nombre": "Sucursal Banco Macro",
+    "slug": { "_type": "slug", "current": "sucursal-banco-macro" },
+    "ubicacion": "Santa Fe, Argentina",
+    "anio": 2023,
+    "categoria": "bancos",
+    "descripcion": "Prueba de carga vía Sanity CLI — reemplazar por el proyecto real y sus fotos desde el Studio.",
+    "destacado": true
+  },
+  {
+    "_id": "proyecto-seed-2",
+    "_type": "proyecto",
+    "nombre": "Concesionaria Volkswagen",
+    "slug": { "_type": "slug", "current": "concesionaria-volkswagen" },
+    "ubicacion": "Santa Fe, Argentina",
+    "anio": 2022,
+    "categoria": "concesionarias",
+    "descripcion": "Prueba de carga vía Sanity CLI — reemplazar por el proyecto real y sus fotos desde el Studio.",
+    "destacado": true
+  }
+]
