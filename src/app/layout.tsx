@@ -32,6 +32,20 @@ const fedraCondensed = localFont({
   ],
 });
 
+// Prueba: Fedra Serif en los títulos grandes (h1 de hero + h2 de sección),
+// para ver el contraste editorial serif/sans. Nada del comp original la
+// pedía — es exploratorio, fácil de revertir si no convence.
+const fedraSerif = localFont({
+  variable: "--font-serif",
+  display: "swap",
+  src: [
+    { path: "../fonts/fedra-serif/FedraSerifAPro-Book.woff2", weight: "400", style: "normal" },
+    { path: "../fonts/fedra-serif/FedraSerifAPro-BookItalic.woff2", weight: "400", style: "italic" },
+    { path: "../fonts/fedra-serif/FedraSerifAPro-Medium.woff2", weight: "500", style: "normal" },
+    { path: "../fonts/fedra-serif/FedraSerifAPro-Bold.woff2", weight: "700", style: "normal" },
+  ],
+});
+
 export const metadata: Metadata = {
   title: "Grupo Ark — Arquitectura y sistemas que construyen valor",
   description:
@@ -44,7 +58,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="es"
-      className={`${fedraSans.variable} ${fedraCondensed.variable} h-full antialiased`}
+      className={`${fedraSans.variable} ${fedraCondensed.variable} ${fedraSerif.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-sans">
         <SiteHeader logo={siteSettings?.logo} />

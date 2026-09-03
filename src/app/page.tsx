@@ -43,7 +43,7 @@ export default async function Home() {
       <section className="mx-auto max-w-[1440px] px-6 pt-10 pb-16 md:px-10 md:pt-16 md:pb-24">
         <div className="grid gap-10 md:grid-cols-2 md:gap-16">
           <div className="flex flex-col justify-center">
-            <h1 className="text-balance font-heading text-[clamp(2.25rem,5vw,3.75rem)] leading-[1.05] font-semibold tracking-tight">
+            <h1 className="text-balance font-serif text-[clamp(2.25rem,5vw,3.75rem)] leading-[1.05] font-normal tracking-tight">
               Arquitectura y sistemas que construyen valor.
             </h1>
             <Link
@@ -113,7 +113,7 @@ export default async function Home() {
       <section className="border-t border-line">
         <div className="mx-auto max-w-[1440px] px-6 py-16 md:px-10 md:py-20">
           <div className="mb-10 flex items-end justify-between">
-            <h2 className="font-heading text-xl font-semibold tracking-[0.02em] uppercase">
+            <h2 className="font-serif text-2xl font-normal">
               Proyectos destacados
             </h2>
             <Link
@@ -151,7 +151,7 @@ export default async function Home() {
         <div className="mx-auto max-w-[1440px] px-6 py-16 md:px-10 md:py-20">
           <div className="grid gap-10 md:grid-cols-4 md:gap-8">
             <div>
-              <h2 className="font-heading text-xl font-semibold tracking-[0.02em] uppercase">
+              <h2 className="font-serif text-2xl font-normal">
                 Comunicación Visual
               </h2>
               <p className="mt-4 text-sm text-ink-soft">
