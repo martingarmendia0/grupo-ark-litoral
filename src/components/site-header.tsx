@@ -14,10 +14,15 @@ import {
 } from "@/components/ui/sheet";
 import { urlFor } from "@/sanity/image";
 
+// Respeta el orden del wireframe (Estructura del Sitio) tal cual lo
+// pasó la diseñadora — no reordenar sin motivo.
 const NAV = [
-  { label: "Proyectos", href: "/proyectos" },
+  { label: "La Empresa", href: "/empresa" },
+  { label: "Construcción en Seco", href: "/construccion-en-seco" },
   { label: "Servicios", href: "/servicios" },
-  { label: "Estudio", href: "/estudio" },
+  { label: "Arquitectura", href: "/arquitectura" },
+  { label: "Prototipos", href: "/prototipos" },
+  { label: "Reconocimientos", href: "/reconocimientos" },
   { label: "Contacto", href: "/contacto" },
 ];
 
@@ -45,7 +50,7 @@ export function SiteHeader({ logo }: { logo?: SanityImageSource | null }) {
       <div className="mx-auto flex max-w-[1440px] items-center justify-between px-6 py-5 md:px-10">
         <Logo logo={logo} />
 
-        <nav className="hidden items-center gap-8 font-mono text-[11px] tracking-[0.08em] uppercase md:flex">
+        <nav className="hidden items-center gap-5 font-mono text-[10px] tracking-[0.06em] uppercase xl:flex">
           {NAV.map((item) => (
             <Link
               key={item.href}
@@ -62,7 +67,7 @@ export function SiteHeader({ logo }: { logo?: SanityImageSource | null }) {
             <Button
               variant="ghost"
               size="icon"
-              className="md:hidden"
+              className="xl:hidden"
               aria-label="Abrir menú"
             >
               <Menu className="size-5" />

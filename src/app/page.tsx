@@ -8,25 +8,28 @@ const PILLARS = [
     n: "01",
     title: "Arquitectura",
     body: "Diseñamos espacios pensados para las personas y su contexto.",
+    href: "/arquitectura",
   },
   {
     n: "02",
     title: "Ingeniería de Proyecto",
     body: "Desarrollamos soluciones técnicas eficientes y sustentables.",
+    href: "/servicios",
   },
   {
     n: "03",
     title: "Comunicación Visual",
     body: "Creamos sistemas visuales que potencian e identifican cada obra.",
+    href: "/servicios",
   },
 ];
 
 // Fallback mientras no haya proyectos cargados en Sanity (o el CMS no esté
-// configurado todavía). Confirmar con Ark si estos dos son proyectos reales
-// o ejemplos de la diseñadora — swap directo por lo que carguen en Studio.
+// configurado todavía) — dos obras reales relevadas de grupoarklitoral.com,
+// no ejemplos inventados. Reemplazar por lo que carguen en Studio.
 const FALLBACK_PROJECTS = [
-  { _id: "fallback-1", nombre: "Casa Parque", ubicacion: "Santa Fe, Argentina", anio: 2024, imagenes: undefined },
-  { _id: "fallback-2", nombre: "Estudio Nobel", ubicacion: "Paraná, Argentina", anio: 2023, imagenes: undefined },
+  { _id: "fallback-1", nombre: "CONICET", ubicacion: "Santa Fe Capital", anio: 2017, imagenes: undefined },
+  { _id: "fallback-2", nombre: "Gimnasio Sunchales", ubicacion: "Sunchales, Santa Fe", anio: 2016, imagenes: undefined },
 ];
 
 export default async function Home() {
@@ -47,7 +50,7 @@ export default async function Home() {
               Arquitectura y sistemas que construyen valor.
             </h1>
             <Link
-              href="/proyectos"
+              href="/arquitectura"
               className="mt-8 inline-flex w-fit items-center gap-2 border-b border-ink pb-1 font-mono text-xs tracking-[0.1em] uppercase"
             >
               Ver proyectos
@@ -82,7 +85,7 @@ export default async function Home() {
               desarrollar proyectos coherentes, funcionales y duraderos.
             </p>
             <Link
-              href="/estudio"
+              href="/empresa"
               className="mt-6 inline-flex w-fit items-center gap-2 border-b border-ink pb-1 font-mono text-xs tracking-[0.1em] uppercase"
             >
               Conocé el estudio
@@ -98,7 +101,7 @@ export default async function Home() {
               </h3>
               <p className="mt-3 text-sm text-ink-soft">{p.body}</p>
               <Link
-                href="/servicios"
+                href={p.href}
                 className="mt-4 inline-flex w-fit items-center gap-1.5 font-mono text-[11px] tracking-[0.08em] uppercase"
               >
                 Ver más
@@ -117,7 +120,7 @@ export default async function Home() {
               Proyectos destacados
             </h2>
             <Link
-              href="/proyectos"
+              href="/arquitectura"
               className="hidden items-center gap-1.5 font-mono text-[11px] tracking-[0.08em] uppercase md:inline-flex"
             >
               Ver todos
