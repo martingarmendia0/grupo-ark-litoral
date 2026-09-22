@@ -8,7 +8,7 @@ export function HeroSection() {
     <section className="mx-auto max-w-[1440px] px-6 pt-10 pb-16 md:px-10 md:pt-16 md:pb-24">
       <div className="grid gap-10 md:grid-cols-2 md:gap-16">
         <div className="flex flex-col justify-center">
-          <h1 className="text-balance font-serif text-[clamp(2.25rem,5vw,3.75rem)] leading-[1.05] font-normal tracking-tight">
+          <h1 className="text-balance font-heading text-[clamp(2.25rem,5vw,3.75rem)] leading-[1.05] font-normal tracking-tight">
             Arquitectura y sistemas que construyen valor.
           </h1>
           <a

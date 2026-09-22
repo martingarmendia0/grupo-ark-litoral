@@ -12,7 +12,7 @@ export function ComunicacionVisualSection({
       <div className="mx-auto max-w-[1440px] px-6 py-16 md:px-10 md:py-20">
         <div className="grid gap-10 md:grid-cols-4 md:gap-8">
           <div>
-            <h2 className="font-serif text-2xl font-normal">
+            <h2 className="font-heading text-2xl font-normal">
               Comunicación Visual
             </h2>
             <p className="mt-4 text-sm text-ink-soft">

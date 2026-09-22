@@ -5,7 +5,7 @@ export function ServiciosSection() {
     <section id="servicios" className="scroll-mt-20 border-t border-line">
       <div className="mx-auto max-w-[1440px] px-6 py-16 md:px-10 md:py-20">
         <span className="font-mono text-xs text-ink-soft">03</span>
-        <h2 className="mt-3 font-serif text-[clamp(1.75rem,3.5vw,2.75rem)] font-normal">
+        <h2 className="mt-3 font-heading text-[clamp(1.75rem,3.5vw,2.75rem)] font-normal">
           Servicios
         </h2>
 

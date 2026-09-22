@@ -11,7 +11,7 @@ export function ProyectosDestacadosSection({
     <section className="border-t border-line">
       <div className="mx-auto max-w-[1440px] px-6 py-16 md:px-10 md:py-20">
         <div className="mb-10 flex items-end justify-between">
-          <h2 className="font-serif text-2xl font-normal">
+          <h2 className="font-heading text-2xl font-normal">
             Proyectos destacados
           </h2>
           <a

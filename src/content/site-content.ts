@@ -152,27 +152,17 @@ export const CLIENTES_CORPORATIVOS = [
   "CONICET",
   "EPE — Energía de Santa Fe",
   "Grupo Bersa",
-  "Grupo Nepote",
 ];
 
+// Una sola oficina a pedido del cliente — la del catálogo (más reciente).
+// Contacto y el footer ("Hablemos") toman este mismo dato, no hay que
+// tocar dos lugares.
 export const OFICINAS = [
   {
-    nombre: "Oficina Central — Santa Fe",
+    nombre: "Oficina Central",
     direccion: "Stgo. de Chile 2860, Santa Fe, CP 3000",
     telefono: "+54 0342-4550204",
     telHref: "+543424550204",
-  },
-  {
-    nombre: "Oficina Técnica — Lincoln (Buenos Aires)",
-    direccion: "Vélez Sarsfield 116, Lincoln, CP 6070",
-    telefono: "+54 2355 431225",
-    telHref: "+542355431225",
-  },
-  {
-    nombre: "Oficina Técnica — Sunchales (Santa Fe)",
-    direccion: "1° de Mayo 68, Sunchales, CP 2322",
-    telefono: "+54 3493 663811",
-    telHref: "+543493663811",
   },
 ];
 

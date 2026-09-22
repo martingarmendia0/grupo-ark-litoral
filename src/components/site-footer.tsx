@@ -1,4 +1,7 @@
 import Link from "next/link";
+import { OFICINAS } from "@/content/site-content";
+
+const oficina = OFICINAS[0];
 
 export function SiteFooter() {
   return (
@@ -16,18 +19,13 @@ export function SiteFooter() {
               >
                 info@grupoarklitoral.com.ar
               </Link>
-              {/* TODO: número real pendiente de confirmar — dejar este
-                  placeholder hasta entonces (mismo número usa el botón de
-                  WhatsApp, mantenerlos en sync cuando llegue el real). */}
               <Link
-                href="tel:+543421234567"
+                href={`tel:${oficina.telHref}`}
                 className="hover:underline underline-offset-4"
               >
-                +54 342 123 4567
+                {oficina.telefono}
               </Link>
-              <span className="text-ink-soft">
-                Gdor. Vera 3718, Santa Fe, CP 3000
-              </span>
+              <span className="text-ink-soft">{oficina.direccion}</span>
             </div>
           </div>
 
@@ -52,7 +50,7 @@ export function SiteFooter() {
         <div className="mt-10 flex flex-col gap-2 border-t border-line pt-5 font-mono text-[10px] tracking-[0.05em] text-ink-soft uppercase md:flex-row md:items-center md:justify-between">
           <span>© Grupo Ark {new Date().getFullYear()}</span>
           <span>31.6333° S, 60.7000° W</span>
-          <span>Tipografía: Fedra Sans / Fedra Serif (Typotheque)</span>
+          <span>Tipografía: Fedra Sans (Typotheque)</span>
         </div>
       </div>
     </footer>
