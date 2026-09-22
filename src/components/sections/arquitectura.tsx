@@ -62,9 +62,11 @@ export function ArquitecturaSection() {
       <div className="border-t border-line">
         <div className="mx-auto max-w-[1440px] px-6 py-16 md:px-10 md:py-20">
           <div className="flex flex-wrap items-end justify-between gap-4">
-            <h3 className="font-heading text-2xl font-normal">
-              Viviendas Particulares
-            </h3>
+            <a href={CATALOGOS.viviendas} download>
+              <h3 className="font-heading text-2xl font-normal hover:underline">
+                Viviendas Particulares
+              </h3>
+            </a>
             <DescargarCatalogo href={CATALOGOS.viviendas} />
           </div>
           <div className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
@@ -79,9 +81,11 @@ export function ArquitecturaSection() {
       <div className="border-t border-line">
         <div className="mx-auto max-w-[1440px] px-6 py-16 md:px-10 md:py-20">
           <div className="flex flex-wrap items-end justify-between gap-4">
-            <h3 className="font-heading text-2xl font-normal">
-              Obras Corporativas
-            </h3>
+            <a href={CATALOGOS.corporativos} download>
+              <h3 className="font-heading text-2xl font-normal hover:underline">
+                Obras Corporativas
+              </h3>
+            </a>
             <DescargarCatalogo href={CATALOGOS.corporativos} />
           </div>
           <div className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">

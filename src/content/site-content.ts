@@ -107,7 +107,7 @@ export const EJEMPLOS_VIVIENDAS: Ejemplo[] = [
 
 // Relevado de Catalogo-Corporativos.pdf
 export const EJEMPLOS_CORPORATIVOS: Ejemplo[] = [
-  { cliente: "Gradys Pastelería", proyecto: "Local comercial, producción y oficinas", m2: "940 m²" },
+  { cliente: "Pastelería Gladys", proyecto: "Local comercial, producción y oficinas", m2: "940 m²" },
   { cliente: "BERSA", proyecto: "Refacción de sucursales Federal y Concordia" },
   { cliente: "Banco Macro", proyecto: "Sucursal bancaria", m2: "200 m²" },
   { cliente: "Nation", proyecto: "Concesionaria RAM y Jeep", m2: "1.500 m²" },
