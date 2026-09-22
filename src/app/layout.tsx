@@ -58,7 +58,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="es"
-      className={`${fedraSans.variable} ${fedraCondensed.variable} ${fedraSerif.variable} h-full antialiased`}
+      className={`${fedraSans.variable} ${fedraCondensed.variable} ${fedraSerif.variable} h-full scroll-smooth antialiased`}
     >
       <body className="min-h-full flex flex-col font-sans">
         <SiteHeader logo={siteSettings?.logo} />

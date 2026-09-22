@@ -1,0 +1,43 @@
+import { SmartImage } from "@/components/placeholder-image";
+import { AccentMark } from "@/components/accent-mark";
+import { CONSTRUCCION_EN_SECO } from "@/content/site-content";
+
+export function ConstruccionEnSecoSection() {
+  return (
+    <section id="construccion-en-seco" className="scroll-mt-20 border-t border-line">
+      <div className="mx-auto grid max-w-[1440px] gap-10 px-6 py-16 md:grid-cols-2 md:gap-16 md:px-10 md:py-20">
+        <div className="flex flex-col justify-center">
+          <span className="font-mono text-xs text-ink-soft">02</span>
+          <h2 className="mt-3 font-serif text-[clamp(1.75rem,3.5vw,2.75rem)] leading-[1.1] font-normal text-balance">
+            Qué es la Construcción en Seco
+          </h2>
+          <p className="mt-6 text-ink-soft">{CONSTRUCCION_EN_SECO.queEs}</p>
+        </div>
+
+        <div className="relative">
+          <SmartImage
+            label="Foto de obra — estructura Steel Frame"
+            ratio={4 / 3}
+            dark
+          />
+          <AccentMark className="top-6 -left-3" />
+        </div>
+      </div>
+
+      <div className="border-t border-line">
+        <div className="mx-auto max-w-[1440px] px-6 py-14 md:px-10 md:py-16">
+          <h3 className="font-heading text-sm font-semibold tracking-[0.02em] uppercase">
+            Ventajas frente a la Construcción Tradicional
+          </h3>
+          <ul className="mt-6 grid gap-x-8 gap-y-4 md:grid-cols-2 lg:grid-cols-3">
+            {CONSTRUCCION_EN_SECO.ventajas.map((v) => (
+              <li key={v} className="border-t border-line pt-4 text-sm text-ink-soft">
+                {v}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+  );
+}

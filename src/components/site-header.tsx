@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Menu } from "lucide-react";
@@ -13,18 +14,7 @@ import {
   SheetTrigger,
 } from "@/components/ui/sheet";
 import { urlFor } from "@/sanity/image";
-
-// Respeta el orden del wireframe (Estructura del Sitio) tal cual lo
-// pasó la diseñadora — no reordenar sin motivo.
-const NAV = [
-  { label: "La Empresa", href: "/empresa" },
-  { label: "Construcción en Seco", href: "/construccion-en-seco" },
-  { label: "Servicios", href: "/servicios" },
-  { label: "Arquitectura", href: "/arquitectura" },
-  { label: "Prototipos", href: "/prototipos" },
-  { label: "Reconocimientos", href: "/reconocimientos" },
-  { label: "Contacto", href: "/contacto" },
-];
+import { SECCIONES } from "@/content/site-content";
 
 // Slot vacío a propósito hasta que carguen el logo real en Sanity
 // (siteSettings.logo, vía /studio) — nunca simulamos un logo inventado.
@@ -45,24 +35,29 @@ function Logo({ logo }: { logo?: SanityImageSource | null }) {
 }
 
 export function SiteHeader({ logo }: { logo?: SanityImageSource | null }) {
+  // Sitio de una sola página — el nav son anclas a secciones, no rutas.
+  // El menú mobile hay que cerrarlo a mano al hacer click (antes se
+  // cerraba solo porque cada link navegaba a otra página).
+  const [open, setOpen] = useState(false);
+
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur">
       <div className="mx-auto flex max-w-[1440px] items-center justify-between px-6 py-5 md:px-10">
         <Logo logo={logo} />
 
         <nav className="hidden items-center gap-5 font-mono text-[10px] tracking-[0.06em] uppercase xl:flex">
-          {NAV.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
+          {SECCIONES.map((s) => (
+            <a
+              key={s.id}
+              href={`#${s.id}`}
               className="text-ink-soft transition-colors hover:text-ink"
             >
-              {item.label}
-            </Link>
+              {s.label}
+            </a>
           ))}
         </nav>
 
-        <Sheet>
+        <Sheet open={open} onOpenChange={setOpen}>
           <SheetTrigger asChild>
             <Button
               variant="ghost"
@@ -78,14 +73,15 @@ export function SiteHeader({ logo }: { logo?: SanityImageSource | null }) {
               <SheetTitle className="font-heading">Grupo Ark</SheetTitle>
             </SheetHeader>
             <nav className="flex flex-col gap-1 px-4">
-              {NAV.map((item) => (
-                <Link
-                  key={item.href}
-                  href={item.href}
+              {SECCIONES.map((s) => (
+                <a
+                  key={s.id}
+                  href={`#${s.id}`}
+                  onClick={() => setOpen(false)}
                   className="border-b border-line py-4 font-mono text-sm tracking-[0.08em] uppercase text-ink"
                 >
-                  {item.label}
-                </Link>
+                  {s.label}
+                </a>
               ))}
             </nav>
           </SheetContent>

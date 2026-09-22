@@ -1,193 +1,144 @@
 /**
- * Contenido real relevado de https://www.grupoarklitoral.com/ (sitio
- * actual), adaptado a la estructura del wireframe de la diseñadora. Todo
- * lo que está acá es texto real de la empresa — no inventado. Lo marcado
- * como "placeholder" en cada página es contenido nuevo del rediseño
- * (Prototipos, Reconocimientos) que el sitio actual no tiene: falta que
- * Ark lo confirme antes de publicar.
+ * Contenido real de Grupo Ark. Fuentes, en orden de autoridad:
+ * 1. Info-Sitio-GrupoArk.docx — documento de estructura y copy que pasó
+ *    el cliente para el rediseño (el más reciente y el que manda).
+ * 2. Catalogo-Particulares.pdf / Catalogo-Corporativos.pdf — catálogos
+ *    impresos (fechados feb-2026), con casos reales y datos de contacto.
+ * 3. grupoarklitoral.com (sitio actual) — solo donde los dos anteriores
+ *    no cubren algo (ej. oficinas de Lincoln y Sunchales).
+ *
+ * OJO: el catálogo lista la oficina central en "Stgo. de Chile 2860,
+ * Santa Fe" — distinto de "Gdor. Vera 3718" que figura en el sitio
+ * actual. Puede ser una mudanza reciente. Usamos la del catálogo por ser
+ * la fuente más nueva, pero hay que confirmarlo con Ark antes de publicar.
  */
 
 export const EMPRESA = {
   fundacion: 2009,
-  intro:
-    "Grupo Ark es una empresa que nace en 2009 como constructora especializada en Drywall y Steel Framing.",
-  mision:
-    "Nuestro objetivo es lograr optimizar recursos y garantizar las condiciones de habitabilidad en nuestras obras mediante la utilización de este sistema constructivo.",
-  transicion:
-    "Esta transición de sistemas constructivos tradicionales hacia sistemas de elementos de acero galvanizados livianos es acompañada por un equipo técnico de profesionales especializados.",
-  valores: [
-    "Somos un equipo de profesionales comprometidos con la construcción, la utilización racional de recursos y la protección del medio ambiente evaluando el impacto de nuestras obras.",
-    "Realizamos proyectos, construimos obras civiles a diferentes escalas y respondemos a los requerimientos de nuestros clientes: corporaciones, particulares y profesionales que aprecien y busquen la diferencia.",
-    "Somos una empresa con experiencia, que crea valor en cada una de sus intervenciones, que busca mejorar constantemente y actualizarse a los nuevos métodos y materiales del mercado.",
-    "Apostamos a la innovación así como a la capacitación de personal en las ciudades donde operamos, permitiendo así el crecimiento económico y desarrollo local. Somos locales y regionales.",
+  trayectoria: "más de 15 años",
+  parrafos: [
+    "Somos especialistas en construcción en seco, con presencia en toda la región litoral. Contamos con un equipo técnico altamente capacitado, comprometido con la innovación, la eficiencia en el uso de los recursos y el respeto por el medio ambiente.",
+    "Desarrollamos proyectos de diversas escalas para clientes particulares, corporativos y profesionales que buscan soluciones de calidad y valor agregado. Nuestra trayectoria de más de 15 años, la actualización permanente y un enfoque riguroso en la excelencia nos permiten aportar valor en cada obra y contribuir al desarrollo local en las zonas donde operamos.",
   ],
 };
 
+// Del catálogo impreso (más completo que el docx de estructura).
 export const EQUIPO = [
-  { nombre: "Javier Puerto", rol: "Arquitecto — Titular", oficina: "Santa Fe" },
-  { nombre: "Xiomara Gazze", rol: "Arquitecta — Gerente", oficina: "Santa Fe" },
-  { nombre: "Vanina Presutti", rol: "Administración", oficina: "Santa Fe" },
-  { nombre: "Victoria Guberman", rol: "Arquitecta — Oficina Técnica", oficina: "Santa Fe" },
-  {
-    nombre: "María del Rosario Cuevas",
-    rol: "Arquitecta — Gerente, Oficina Técnica",
-    oficina: "Lincoln (Buenos Aires)",
-  },
-  { nombre: "Néstor Boero", rol: "Arquitecto — Gerente, Oficina Técnica", oficina: "Sunchales (Santa Fe)" },
-  { nombre: "Fernando Moral", rol: "Departamento legal y comercial", oficina: "Santa Fe" },
+  { nombre: "Arq. Hugo Javier Puerto", rol: "Titular" },
+  { nombre: "Arq. Xiomara Gazze", rol: "Gerente" },
+  { nombre: "David Ramírez", rol: "Gestión Arkitektur" },
+  { nombre: "Arq. Victoria Guberman", rol: "Oficina Técnica" },
+  { nombre: "Arq. Mauro Yardín", rol: "Oficina Técnica" },
+  { nombre: "Arq. María Belén Espinosa", rol: "Oficina Técnica" },
+  { nombre: "Arq. Ángela Lucía Budini", rol: "Oficina Técnica" },
+  { nombre: "Lic. Adela Rezza", rol: "Diseño Gráfico" },
+  { nombre: "Vanina Presutti", rol: "Administración" },
 ];
 
-export const JEFES_DE_GRUPO = [
-  { nombre: "Hernán Bruno", especialidad: "Steel Frame & Drywall" },
-  { nombre: "Diego Franco", especialidad: "Steel Frame & Drywall" },
-  { nombre: "David Ramírez", especialidad: "Pintura" },
-  { nombre: "Gonzalo Tacca", especialidad: "Construcción tradicional" },
-];
+export const CONSTRUCCION_EN_SECO = {
+  queEs:
+    "La construcción en seco es un sistema constructivo que se apoya en la utilización de componentes previamente diseñadas que se ensamblan entre sí: estructuras metálicas pesadas, placas de rigidización, aislaciones, paneles (Steel Frame), estructura metálica liviana, placas y tabiques (Drywall); sin recurrir a los procesos húmedos tradicionales propios de la construcción convencional. Este sistema permite un control mucho mayor del proceso y una ejecución más precisa desde el primer momento. Esto se traduce en obras notablemente más limpias, con menos polvo, menos residuos y una intervención mucho más ordenada.",
+  ventajas: [
+    "Mejor previsión de costos gracias a materiales estandarizados",
+    "Etapas de obra más claras, organizadas y eficientes",
+    "Reducción de los tiempos de ejecución",
+    "Mayor resistencia térmica",
+    "Menor impacto ambiental, reducción de huella de carbono durante todo el ciclo de producción",
+    "Posibilidad de desarrollar distintas etapas de la obra en simultáneo",
+    "Aceleración de los plazos sin comprometer la calidad",
+    "Finalización de las obras en tiempos significativamente menores que los sistemas tradicionales",
+    "Solución ágil, eficiente y sustentable",
+  ],
+};
 
 export const SERVICIOS = [
   {
-    titulo: "Desarrollo de proyectos Llave en Mano",
+    titulo: "Proyectos Llave en Mano",
     descripcion:
-      "Nos encargamos de todo el proceso, desde la idea hasta la entrega final, asegurando calidad y cumplimiento en cada etapa.",
+      "Nos ocupamos de todo el proceso, desde la planificación hasta la entrega final. Coordinamos cada etapa para garantizar calidad, eficiencia y cumplimiento de plazos.",
   },
   {
     titulo: "Asesoramiento Técnico / Ingeniería",
     descripcion:
-      "Brindamos soporte especializado para asegurar la viabilidad técnica y constructiva de cada proyecto.",
+      "Brindamos soporte técnico especializado para optimizar cada proyecto. Analizamos soluciones constructivas, resolvemos desafíos técnicos y acompañamos la toma de decisiones.",
   },
   {
     titulo: "Cómputos y Presupuestos",
     descripcion:
-      "Desarrollamos cómputos detallados y presupuestos ajustados que brindan previsibilidad y transparencia.",
+      "Elaboramos cómputos precisos y presupuestos detallados que permiten planificar la obra con previsibilidad, optimizando recursos y costos.",
   },
   {
     titulo: "Soluciones para Arquitectos y Desarrolladores",
     descripcion:
-      "Acompañamos a profesionales con soluciones constructivas adaptadas a cada necesidad.",
+      "Trabajamos como aliados estratégicos de estudios y desarrolladores, aportando experiencia técnica, flexibilidad y soluciones adaptadas a cada proyecto.",
   },
   {
     titulo: "Soporte Gráfico",
     descripcion:
-      "Documentación técnica y gráfica de obra para acompañar cada etapa del proyecto.",
+      "Integramos diseño gráfico e identidad visual para fortalecer la presentación de proyectos y generar una comunicación clara, profesional y coherente.",
   },
 ];
 
-export type ProyectoReal = {
-  nombre: string;
-  tipo: string;
-  sistema: string;
-  detalle?: string;
+export const ETAPAS_PROYECTO = [
+  {
+    titulo: "Anteproyecto",
+    descripcion:
+      "El anteproyecto es la primera definición del diseño y permite visualizar la propuesta general mediante plantas, vistas e imágenes. Es una instancia de intercambio con el comitente, donde se realizan ajustes hasta alcanzar una propuesta consensuada. Incluye una estimación preliminar de costos y la documentación necesaria para evaluar el proyecto, aclarando que no corresponde a planos municipales. Una vez aprobada esta etapa, se avanza al desarrollo del proyecto.",
+  },
+  {
+    titulo: "Proyecto e Ingeniería",
+    descripcion:
+      "Esta etapa desarrolla la propuesta definitiva con toda la documentación necesaria para su ejecución. Comprende el legajo ejecutivo, el cómputo y presupuesto final, detalles constructivos, modelo 3D y la ingeniería estructural del sistema constructivo elegido. Se entregan planos técnicos, memorias de cálculo, planillas de materiales y toda la documentación ejecutiva en formato digital (PDF), lista para la construcción.",
+  },
+];
+
+export type Ejemplo = {
+  cliente: string;
+  proyecto: string;
   m2?: string;
-  anio?: string;
-  ubicacion: string;
-  cliente: "corporativo" | "particular";
-  categoria: "bancos" | "concesionarias" | "publico" | "institucional" | "viviendas";
 };
 
-// Relevado de /steelframe — el listado real de obras del sitio actual.
-export const PROYECTOS_REALES: ProyectoReal[] = [
+// Relevado de Catalogo-Particulares.pdf
+export const EJEMPLOS_VIVIENDAS: Ejemplo[] = [
+  { cliente: "Casa R", proyecto: "Vivienda familiar", m2: "197 m² casa · 61 m² galería" },
+  { cliente: "SM39", proyecto: "Redistribución de espacios, pisos y mobiliario a medida", m2: "60 m²" },
+  { cliente: "Finca Villa Josefina", proyecto: "Vivienda familiar y estudio", m2: "90 m² casa · 40 m² torre" },
+];
+
+// Relevado de Catalogo-Corporativos.pdf
+export const EJEMPLOS_CORPORATIVOS: Ejemplo[] = [
+  { cliente: "Gradys Pastelería", proyecto: "Local comercial, producción y oficinas", m2: "940 m²" },
+  { cliente: "BERSA", proyecto: "Refacción de sucursales Federal y Concordia" },
+  { cliente: "Banco Macro", proyecto: "Sucursal bancaria", m2: "200 m²" },
+  { cliente: "Nation", proyecto: "Concesionaria RAM y Jeep", m2: "1.500 m²" },
+  { cliente: "FIAT", proyecto: "Concesionaria — entrega 0km, service y taller", m2: "2.400 m²" },
+  { cliente: "Tzará", proyecto: "Refacción de local comercial", m2: "200 m²" },
+];
+
+export const CATALOGOS = {
+  viviendas: "/catalogos/catalogo-viviendas-particulares.pdf",
+  corporativos: "/catalogos/catalogo-obras-corporativas.pdf",
+};
+
+// El wireframe original nombraba los prototipos Domu/Modu/Lito/Corner; el
+// documento de estructura (más nuevo) los renombró a Domu1-4. Usamos esta
+// última versión — confirmar con Ark cuál es el nombre definitivo.
+export const PROTOTIPOS = ["Domu1", "Domu2", "Domu3", "Domu4"];
+
+// Reales, del documento de estructura.
+export const PREMIOS = [
   {
-    nombre: "Sucursal Isuzu",
-    tipo: "Concesionaria",
-    sistema: "Obra nueva en sistema Steel Frame y tradicional",
-    detalle: "Ingeniería, construcción y dirección de obra",
-    ubicacion: "Santa Fe",
-    cliente: "corporativo",
-    categoria: "concesionarias",
+    titulo: "Mención Honorífica en Concurso Provincial de Anteproyectos",
+    proyecto: "Nuevo Edificio Escuela de Educación Técnica N° 712",
+    lugar: "Timbúes, Santa Fe",
   },
   {
-    nombre: "Banco Macro",
-    tipo: "Sucursal bancaria",
-    sistema: "Obra nueva en sistema Steel Frame",
-    detalle: "Ingeniería, construcción y dirección de obra",
-    m2: "80 m²",
-    ubicacion: "Parque Industrial Alvear, Rosario",
-    cliente: "corporativo",
-    categoria: "bancos",
-  },
-  {
-    nombre: "CONICET",
-    tipo: "Oficinas",
-    sistema: "Ampliación en sistema Steel Frame",
-    detalle: "Ingeniería, construcción y dirección de obra",
-    anio: "2017 — en construcción",
-    ubicacion: "Santa Fe Capital",
-    cliente: "corporativo",
-    categoria: "publico",
-  },
-  {
-    nombre: "Gimnasio Sunchales",
-    tipo: "Gimnasio",
-    sistema: "Obra nueva en sistema Steel Frame y construcción tradicional",
-    detalle: "Ingeniería, construcción y dirección de obra",
-    anio: "2016",
-    ubicacion: "Sunchales, Santa Fe",
-    cliente: "corporativo",
-    categoria: "institucional",
-  },
-  {
-    nombre: "Casa CAR",
-    tipo: "Vivienda unifamiliar entre medianeras",
-    sistema: "Remodelación en sistema Steel Frame",
-    anio: "2018",
-    ubicacion: "Santa Fe Capital",
-    cliente: "particular",
-    categoria: "viviendas",
-  },
-  {
-    nombre: "Casa BAL",
-    tipo: "Vivienda unifamiliar",
-    sistema: "Obra nueva en sistema Steel Frame",
-    m2: "204 m²",
-    anio: "2016",
-    ubicacion: "Santa Fe Capital",
-    cliente: "particular",
-    categoria: "viviendas",
-  },
-  {
-    nombre: "Casa STA",
-    tipo: "Vivienda unifamiliar",
-    sistema: "Ampliación en sistema Steel Frame",
-    detalle: "Ingeniería, construcción y dirección de obra",
-    anio: "2016",
-    ubicacion: "Santa Fe Capital",
-    cliente: "particular",
-    categoria: "viviendas",
-  },
-  {
-    nombre: "Casa FRA",
-    tipo: "Vivienda unifamiliar",
-    sistema: "Sistema Steel Frame",
-    anio: "2014",
-    ubicacion: "Santa Fe Capital",
-    cliente: "particular",
-    categoria: "viviendas",
-  },
-  {
-    nombre: "Casa CHI",
-    tipo: "Vivienda unifamiliar",
-    sistema: "Remodelación en sistema Steel Frame",
-    m2: "204 m²",
-    anio: "2016",
-    ubicacion: "Santa Fe Capital",
-    cliente: "particular",
-    categoria: "viviendas",
-  },
-  {
-    nombre: "Casa RIB",
-    tipo: "Vivienda unifamiliar",
-    sistema: "Obra nueva en sistema Steel Frame",
-    m2: "360 m²",
-    anio: "2017 — en construcción",
-    ubicacion: "San Justo, Santa Fe",
-    cliente: "particular",
-    categoria: "viviendas",
+    titulo: "Mención Honorífica en Concurso Provincial de Anteproyectos",
+    proyecto: "Edificio Nueva Sede FAENI",
+    lugar: "Rosario, Santa Fe",
   },
 ];
 
-export const ANTEPROYECTOS = ["Casa QUA", "Casa ARE", "Casa QUI", "Casa SPR", "Casa TOS"];
-
-// Relevado de /clientes-corporativos — nombres reales de clientes.
 export const CLIENTES_CORPORATIVOS = [
   "Banco Macro",
   "Nuevo Banco de Entre Ríos",
@@ -196,6 +147,7 @@ export const CLIENTES_CORPORATIVOS = [
   "Peugeot",
   "Isuzu",
   "Jeep",
+  "FIAT",
   "Quick Lane",
   "CONICET",
   "EPE — Energía de Santa Fe",
@@ -206,7 +158,7 @@ export const CLIENTES_CORPORATIVOS = [
 export const OFICINAS = [
   {
     nombre: "Oficina Central — Santa Fe",
-    direccion: "Gdor. Vera 3718, Santa Fe, CP 3000",
+    direccion: "Stgo. de Chile 2860, Santa Fe, CP 3000",
     telefono: "+54 0342-4550204",
     telHref: "+543424550204",
   },
@@ -222,4 +174,16 @@ export const OFICINAS = [
     telefono: "+54 3493 663811",
     telHref: "+543493663811",
   },
+];
+
+// Secciones del sitio (single-page). El orden acá es el orden en pantalla
+// y el orden del nav — no reordenar sin que lo pida el wireframe.
+export const SECCIONES = [
+  { id: "empresa", label: "La Empresa" },
+  { id: "construccion-en-seco", label: "Construcción en Seco" },
+  { id: "servicios", label: "Servicios" },
+  { id: "arquitectura", label: "Arquitectura" },
+  { id: "prototipos", label: "Prototipos" },
+  { id: "reconocimientos", label: "Reconocimientos" },
+  { id: "contacto", label: "Contacto" },
 ];
