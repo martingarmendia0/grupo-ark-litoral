@@ -22,17 +22,14 @@ export const EMPRESA = {
   ],
 };
 
-// Del catálogo impreso (más completo que el docx de estructura).
+// Agrupado por área, tal como en el comp de la diseñadora (oct-2026).
 export const EQUIPO = [
-  { nombre: "Arq. Hugo Javier Puerto", rol: "Titular" },
-  { nombre: "Arq. Xiomara Gazze", rol: "Gerente" },
-  { nombre: "David Ramírez", rol: "Gestión Arkitektur" },
-  { nombre: "Arq. Victoria Guberman", rol: "Oficina Técnica" },
-  { nombre: "Arq. Mauro Yardín", rol: "Oficina Técnica" },
-  { nombre: "Arq. María Belén Espinosa", rol: "Oficina Técnica" },
-  { nombre: "Arq. Ángela Lucía Budini", rol: "Oficina Técnica" },
-  { nombre: "Lic. Adela Rezza", rol: "Diseño Gráfico" },
-  { nombre: "Vanina Presutti", rol: "Administración" },
+  { area: "Titular", nombres: ["Arq. Javier Puerto"] },
+  { area: "Gerente", nombres: ["Arq. Xiomara Gazze"] },
+  { area: "Oficina Técnica", nombres: ["Arq. Victoria Guberman", "Arq. Mauro Yardín"] },
+  { area: "Arkitekctur", nombres: ["Arq. Belén Espinosa", "David Ramírez"] },
+  { area: "Diseño Gráfico", nombres: ["Lic. Adela Rezza"] },
+  { area: "Administración", nombres: ["Vanina Presutti"] },
 ];
 
 export const CONSTRUCCION_EN_SECO = {
@@ -53,26 +50,31 @@ export const CONSTRUCCION_EN_SECO = {
 
 export const SERVICIOS = [
   {
+    icono: "/img/iconos/llave-en-mano.jpg",
     titulo: "Proyectos Llave en Mano",
     descripcion:
       "Nos ocupamos de todo el proceso, desde la planificación hasta la entrega final. Coordinamos cada etapa para garantizar calidad, eficiencia y cumplimiento de plazos.",
   },
   {
+    icono: "/img/iconos/ingenieria.jpg",
     titulo: "Asesoramiento Técnico / Ingeniería",
     descripcion:
       "Brindamos soporte técnico especializado para optimizar cada proyecto. Analizamos soluciones constructivas, resolvemos desafíos técnicos y acompañamos la toma de decisiones.",
   },
   {
+    icono: "/img/iconos/computos.jpg",
     titulo: "Cómputos y Presupuestos",
     descripcion:
       "Elaboramos cómputos precisos y presupuestos detallados que permiten planificar la obra con previsibilidad, optimizando recursos y costos.",
   },
   {
+    icono: "/img/iconos/arquitectos.jpg",
     titulo: "Soluciones para Arquitectos y Desarrolladores",
     descripcion:
       "Trabajamos como aliados estratégicos de estudios y desarrolladores, aportando experiencia técnica, flexibilidad y soluciones adaptadas a cada proyecto.",
   },
   {
+    icono: "/img/iconos/soporte-grafico.jpg",
     titulo: "Soporte Gráfico",
     descripcion:
       "Integramos diseño gráfico e identidad visual para fortalecer la presentación de proyectos y generar una comunicación clara, profesional y coherente.",
@@ -137,21 +139,6 @@ export const PREMIOS = [
     proyecto: "Edificio Nueva Sede FAENI",
     lugar: "Rosario, Santa Fe",
   },
-];
-
-export const CLIENTES_CORPORATIVOS = [
-  "Banco Macro",
-  "Nuevo Banco de Entre Ríos",
-  "Banco Santa Fe",
-  "Volkswagen",
-  "Peugeot",
-  "Isuzu",
-  "Jeep",
-  "FIAT",
-  "Quick Lane",
-  "CONICET",
-  "EPE — Energía de Santa Fe",
-  "Grupo Bersa",
 ];
 
 // Una sola oficina a pedido del cliente — la del catálogo (más reciente).

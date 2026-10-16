@@ -7,7 +7,7 @@ export function ConstruccionEnSecoSection() {
     <section id="construccion-en-seco" className="scroll-mt-20 border-t border-line">
       <div className="mx-auto grid max-w-[1440px] gap-10 px-6 py-16 md:grid-cols-2 md:gap-16 md:px-10 md:py-20">
         <div className="flex flex-col justify-center">
-          <span className="font-mono text-xs text-ink-soft">02</span>
+          <span className="font-mono text-xs text-ink-soft">02.</span>
           <h2 className="mt-3 font-heading text-[clamp(1.75rem,3.5vw,2.75rem)] leading-[1.1] font-normal text-balance">
             Qué es la Construcción en Seco
           </h2>

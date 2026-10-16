@@ -1,10 +1,11 @@
-import { PREMIOS, CLIENTES_CORPORATIVOS } from "@/content/site-content";
+import Image from "next/image";
+import { PREMIOS } from "@/content/site-content";
 
 export function ReconocimientosSection() {
   return (
     <section id="reconocimientos" className="scroll-mt-20 border-t border-line">
       <div className="mx-auto max-w-[1440px] px-6 py-16 md:px-10 md:py-20">
-        <span className="font-mono text-xs text-ink-soft">06</span>
+        <span className="font-mono text-xs text-ink-soft">06.</span>
         <h2 className="mt-3 font-heading text-[clamp(1.75rem,3.5vw,2.75rem)] font-normal">
           Reconocimientos
         </h2>
@@ -27,16 +28,14 @@ export function ReconocimientosSection() {
         <h3 className="mt-16 font-heading text-sm font-semibold tracking-[0.02em] uppercase">
           Clientes que validan nuestra trayectoria
         </h3>
-        <div className="mt-6 grid grid-cols-2 gap-px border border-line bg-line md:grid-cols-3 lg:grid-cols-4">
-          {CLIENTES_CORPORATIVOS.map((c) => (
-            <div
-              key={c}
-              className="flex min-h-24 items-center justify-center bg-paper p-4 text-center font-heading text-sm"
-            >
-              {c}
-            </div>
-          ))}
-        </div>
+        <Image
+          src="/img/clientes.jpg"
+          alt="Clientes: Quick Lane, Nation, Escobar, Pastelería Gladys, CONICET, Banco Entre Ríos, EPE, DS Store, La Citi Sport, Amiun Toyota, El Emporio de la Construcción, SM Salud, Penguin, Paula Cahen D'Anvers, Grupo Sancor Seguros, Banco Santa Fe, Banco Macro, Aremat, San José Aberturas, Bairesprint"
+          width={1600}
+          height={646}
+          sizes="(min-width: 1440px) 1360px, 100vw"
+          className="mt-8 w-full mix-blend-multiply"
+        />
       </div>
     </section>
   );

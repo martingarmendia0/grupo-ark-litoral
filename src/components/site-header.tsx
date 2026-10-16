@@ -15,9 +15,9 @@ import {
 } from "@/components/ui/sheet";
 import { urlFor } from "@/sanity/image";
 import { SECCIONES } from "@/content/site-content";
+import { ArkLogo } from "@/components/ark-logo";
 
-// Slot vacío a propósito hasta que carguen el logo real en Sanity
-// (siteSettings.logo, vía /studio) — nunca simulamos un logo inventado.
+// Si cargan un logo en Sanity (siteSettings.logo) tiene prioridad.
 function Logo({ logo }: { logo?: SanityImageSource | null }) {
   const src = logo ? urlFor(logo)?.height(72).fit("max").url() : null;
 
@@ -26,9 +26,7 @@ function Logo({ logo }: { logo?: SanityImageSource | null }) {
       {src ? (
         <Image src={src} alt="Grupo Ark" width={112} height={36} className="h-9 w-auto" />
       ) : (
-        <span className="flex h-9 w-28 items-center justify-center border border-dashed border-line font-mono text-[10px] tracking-[0.1em] text-ink-soft uppercase">
-          Logo
-        </span>
+        <ArkLogo />
       )}
     </Link>
   );
