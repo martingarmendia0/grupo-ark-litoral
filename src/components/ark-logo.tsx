@@ -10,7 +10,7 @@ export function ArkLogo() {
       width={1463}
       height={744}
       priority
-      className="h-10 w-auto"
+      className="h-14 w-auto md:h-16"
     />
   );
 }
