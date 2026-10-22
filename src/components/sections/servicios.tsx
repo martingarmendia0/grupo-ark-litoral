@@ -22,7 +22,7 @@ export function ServiciosSection() {
                 height={48}
                 className="mix-blend-multiply"
               />
-              <h3 className="mt-4 font-heading text-base font-semibold">
+              <h3 className="mt-4 whitespace-pre-line font-heading text-base font-semibold">
                 {s.titulo}
               </h3>
               <p className="mt-3 text-sm text-ink-soft">{s.descripcion}</p>

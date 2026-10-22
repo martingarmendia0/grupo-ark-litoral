@@ -2,19 +2,19 @@ import { ArrowRight } from "lucide-react";
 
 const PILLARS = [
   {
-    n: "01",
+    n: "04.",
     title: "Arquitectura",
     body: "Diseñamos espacios pensados para las personas y su contexto.",
     href: "#arquitectura",
   },
   {
-    n: "02",
+    n: "03.",
     title: "Ingeniería de Proyecto",
     body: "Desarrollamos soluciones técnicas eficientes y sustentables.",
     href: "#servicios",
   },
   {
-    n: "03",
+    n: "03.",
     title: "Comunicación Visual",
     body: "Creamos sistemas visuales que potencian e identifican cada obra.",
     href: "#servicios",
@@ -40,7 +40,7 @@ export function IntroPilaresSection() {
         </div>
 
         {PILLARS.map((p) => (
-          <div key={p.n} className="border-t border-line pt-5 md:border-t-0 md:pt-0">
+          <div key={p.title} className="border-t border-line pt-5 md:border-t-0 md:pt-0">
             <span className="font-mono text-xs text-ink-soft">{p.n}</span>
             <h3 className="mt-3 font-heading text-sm font-semibold tracking-[0.02em] uppercase">
               {p.title}

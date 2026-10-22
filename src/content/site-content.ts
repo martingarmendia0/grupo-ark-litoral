@@ -28,7 +28,7 @@ export const EQUIPO = [
   { area: "Gerente", nombres: ["Arq. Xiomara Gazze"] },
   { area: "Oficina Técnica", nombres: ["Arq. Victoria Guberman", "Arq. Mauro Yardín"] },
   { area: "Arkitekctur", nombres: ["Arq. Belén Espinosa", "David Ramírez"] },
-  { area: "Diseño Gráfico", nombres: ["Lic. Adela Rezza"] },
+  { area: "Diseño Gráfico", nombres: ["LDCV Adela Rezza"] },
   { area: "Administración", nombres: ["Vanina Presutti"] },
 ];
 
@@ -51,7 +51,7 @@ export const CONSTRUCCION_EN_SECO = {
 export const SERVICIOS = [
   {
     icono: "/img/iconos/llave-en-mano.jpg",
-    titulo: "Proyectos Llave en Mano",
+    titulo: "Proyectos\nLlave en Mano",
     descripcion:
       "Nos ocupamos de todo el proceso, desde la planificación hasta la entrega final. Coordinamos cada etapa para garantizar calidad, eficiencia y cumplimiento de plazos.",
   },
