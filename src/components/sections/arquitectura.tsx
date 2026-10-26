@@ -1,5 +1,6 @@
 import { Download } from "lucide-react";
 import { PlaceholderImage } from "@/components/placeholder-image";
+import { Slideshow } from "@/components/slideshow";
 import {
   ETAPAS_PROYECTO,
   EJEMPLOS_VIVIENDAS,
@@ -8,10 +9,14 @@ import {
   type Ejemplo,
 } from "@/content/site-content";
 
-function EjemploCard({ e }: { e: Ejemplo }) {
+function EjemploCard({ e, i }: { e: Ejemplo; i: number }) {
   return (
     <div>
-      <PlaceholderImage label={`Foto de obra — ${e.cliente}`} ratio={4 / 3} />
+      {e.imagenes?.length ? (
+        <Slideshow images={e.imagenes} alt={`${e.cliente} — ${e.proyecto}`} offset={i * 1500} />
+      ) : (
+        <PlaceholderImage label={`Foto de obra — ${e.cliente}`} ratio={4 / 3} />
+      )}
       <h4 className="mt-3 font-heading text-base font-semibold">{e.cliente}</h4>
       <p className="text-sm text-ink-soft">{e.proyecto}</p>
       {e.m2 && (
@@ -70,8 +75,8 @@ export function ArquitecturaSection() {
             <DescargarCatalogo href={CATALOGOS.viviendas} />
           </div>
           <div className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {EJEMPLOS_VIVIENDAS.map((e) => (
-              <EjemploCard key={e.cliente} e={e} />
+            {EJEMPLOS_VIVIENDAS.map((e, i) => (
+              <EjemploCard key={e.cliente} e={e} i={i} />
             ))}
           </div>
         </div>
@@ -89,8 +94,8 @@ export function ArquitecturaSection() {
             <DescargarCatalogo href={CATALOGOS.corporativos} />
           </div>
           <div className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {EJEMPLOS_CORPORATIVOS.map((e) => (
-              <EjemploCard key={e.cliente} e={e} />
+            {EJEMPLOS_CORPORATIVOS.map((e, i) => (
+              <EjemploCard key={e.cliente} e={e} i={i} />
             ))}
           </div>
           <p className="mt-8 font-mono text-[11px] tracking-[0.05em] text-ink-soft uppercase">

@@ -1,4 +1,5 @@
-import { SmartImage } from "@/components/placeholder-image";
+import Image from "next/image";
+import { AspectRatio } from "@/components/ui/aspect-ratio";
 import { AccentMark } from "@/components/accent-mark";
 import { CONSTRUCCION_EN_SECO } from "@/content/site-content";
 
@@ -15,11 +16,15 @@ export function ConstruccionEnSecoSection() {
         </div>
 
         <div className="relative">
-          <SmartImage
-            label="Foto de obra — estructura Steel Frame"
-            ratio={4 / 3}
-            dark
-          />
+          <AspectRatio ratio={4 / 5} className="overflow-hidden">
+            <Image
+              src="/img/obras/construccion-en-seco.jpg"
+              alt="Obra en construcción en seco: estructura, placas y aislación"
+              fill
+              sizes="(min-width: 768px) 50vw, 100vw"
+              className="object-cover"
+            />
+          </AspectRatio>
           <AccentMark className="top-6 -left-3" />
         </div>
       </div>

@@ -98,22 +98,28 @@ export type Ejemplo = {
   cliente: string;
   proyecto: string;
   m2?: string;
+  imagenes?: string[];
 };
+
+// Fotos en public/img/obras (optimizadas desde la carpeta "Imágenes").
+const fotos = (slug: string, nums: string[]) =>
+  nums.map((n) => `/img/obras/${slug}-${n}.jpg`);
 
 // Relevado de Catalogo-Particulares.pdf
 export const EJEMPLOS_VIVIENDAS: Ejemplo[] = [
-  { cliente: "Casa R", proyecto: "Vivienda familiar", m2: "197 m² casa · 61 m² galería" },
-  { cliente: "SM39", proyecto: "Redistribución de espacios, pisos y mobiliario a medida", m2: "60 m²" },
-  { cliente: "Finca Villa Josefina", proyecto: "Vivienda familiar y estudio", m2: "90 m² casa · 40 m² torre" },
+  { cliente: "Casa R", proyecto: "Vivienda familiar", m2: "197 m² casa · 61 m² galería", imagenes: fotos("casa-r", ["01", "02", "03", "04"]) },
+  { cliente: "SM39", proyecto: "Redistribución de espacios, pisos y mobiliario a medida", m2: "60 m²", imagenes: fotos("sm39", ["01", "02", "03", "04"]) },
+  { cliente: "Finca Villa Josefina", proyecto: "Vivienda familiar y estudio", m2: "90 m² casa · 40 m² torre", imagenes: fotos("finca-villa-josefina", ["03", "01", "02", "11", "13", "15"]) },
 ];
 
 // Relevado de Catalogo-Corporativos.pdf
 export const EJEMPLOS_CORPORATIVOS: Ejemplo[] = [
-  { cliente: "Pastelería Gladys", proyecto: "Local comercial, producción y oficinas", m2: "940 m²" },
-  { cliente: "BERSA", proyecto: "Refacción de sucursales Federal y Concordia" },
+  { cliente: "Pastelería Gladys", proyecto: "Local comercial, producción y oficinas", m2: "940 m²", imagenes: fotos("gladys", ["02", "01", "03", "04", "05", "06", "07", "08", "09"]) },
+  // Las fotos "BcoER" llevan la marca del Banco Entre Ríos: van con BERSA.
+  { cliente: "BERSA", proyecto: "Refacción de sucursales Federal y Concordia", imagenes: fotos("bersa", ["01", "02", "03", "04"]) },
   { cliente: "Banco Macro", proyecto: "Sucursal bancaria", m2: "200 m²" },
-  { cliente: "Nation", proyecto: "Concesionaria RAM y Jeep", m2: "1.500 m²" },
-  { cliente: "FIAT", proyecto: "Concesionaria — entrega 0km, service y taller", m2: "2.400 m²" },
+  { cliente: "Nation", proyecto: "Concesionaria RAM y Jeep", m2: "1.500 m²", imagenes: fotos("nation", ["02", "01", "03"]) },
+  { cliente: "FIAT", proyecto: "Concesionaria — entrega 0km, service y taller", m2: "2.400 m²", imagenes: fotos("fiat", ["01", "03b", "03", "04", "05"]) },
   { cliente: "Tzará", proyecto: "Refacción de local comercial", m2: "200 m²" },
 ];
 
