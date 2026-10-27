@@ -7,7 +7,6 @@ import { EmpresaSection } from "@/components/sections/empresa";
 import { ConstruccionEnSecoSection } from "@/components/sections/construccion-en-seco";
 import { ServiciosSection } from "@/components/sections/servicios";
 import { ArquitecturaSection } from "@/components/sections/arquitectura";
-import { PrototiposSection } from "@/components/sections/prototipos";
 import { ReconocimientosSection } from "@/components/sections/reconocimientos";
 import { ContactoSection } from "@/components/sections/contacto";
 
@@ -37,7 +36,8 @@ export default async function Home() {
       <ConstruccionEnSecoSection />
       <ServiciosSection />
       <ArquitecturaSection />
-      <PrototiposSection />
+      {/* Prototipos oculto hasta que Ark cierre al menos un modelo:
+          reactivar importando PrototiposSection y sumándolo a SECCIONES. */}
       <ReconocimientosSection />
       <ContactoSection />
     </>

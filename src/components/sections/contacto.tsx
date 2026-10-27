@@ -4,7 +4,7 @@ export function ContactoSection() {
   return (
     <section id="contacto" className="scroll-mt-20 border-t border-line">
       <div className="mx-auto max-w-[1440px] px-6 py-16 md:px-10 md:py-20">
-        <span className="font-mono text-xs text-ink-soft">07.</span>
+        <span className="font-mono text-xs text-ink-soft">06.</span>
         <h2 className="mt-3 font-heading text-[clamp(1.75rem,3.5vw,2.75rem)] font-normal">
           Formulario de Consulta
         </h2>

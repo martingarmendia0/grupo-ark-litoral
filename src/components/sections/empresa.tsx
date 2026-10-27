@@ -1,5 +1,4 @@
 import Image from "next/image";
-import { PlaceholderImage } from "@/components/placeholder-image";
 import { EMPRESA, EQUIPO } from "@/content/site-content";
 
 export function EmpresaSection() {
@@ -34,7 +33,7 @@ export function EmpresaSection() {
           </div>
         </div>
 
-        <div className="flex flex-col gap-10">
+        <div className="flex flex-col justify-center">
           <div className="flex flex-col gap-5">
             {EMPRESA.parrafos.map((p) => (
               <p key={p.slice(0, 24)} className="text-ink-soft">
@@ -42,8 +41,6 @@ export function EmpresaSection() {
               </p>
             ))}
           </div>
-          {/* TODO: reemplazar por la foto grupal del equipo cuando la pasen. */}
-          <PlaceholderImage label="Foto del equipo" ratio={19 / 10} />
         </div>
       </div>
     </section>

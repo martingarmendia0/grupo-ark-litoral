@@ -166,7 +166,6 @@ export const SECCIONES = [
   { id: "construccion-en-seco", label: "Construcción en Seco" },
   { id: "servicios", label: "Servicios" },
   { id: "arquitectura", label: "Arquitectura" },
-  { id: "prototipos", label: "Prototipos" },
   { id: "reconocimientos", label: "Reconocimientos" },
   { id: "contacto", label: "Contacto" },
 ];
