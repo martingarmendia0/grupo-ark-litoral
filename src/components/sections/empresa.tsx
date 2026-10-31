@@ -1,15 +1,13 @@
 import Image from "next/image";
 import { EMPRESA, EQUIPO } from "@/content/site-content";
+import { SectionHeader } from "@/components/section-header";
 
 export function EmpresaSection() {
   return (
     <section id="empresa" className="scroll-mt-20 border-t border-line">
       <div className="mx-auto grid max-w-[1440px] gap-12 px-6 py-16 md:grid-cols-2 md:gap-16 md:px-10 md:py-20">
         <div className="flex flex-col">
-          <p className="font-mono text-xs text-ink-soft">01.</p>
-          <h2 className="mt-3 font-heading text-[clamp(2rem,4vw,3.25rem)] font-normal">
-            La Empresa
-          </h2>
+          <SectionHeader id="empresa" />
 
           <div className="mt-auto pt-16">
             <Image src="/img/barrita.png" alt="" aria-hidden width={44} height={49} />

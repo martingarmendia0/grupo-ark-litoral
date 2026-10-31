@@ -96,7 +96,8 @@ export const ETAPAS_PROYECTO = [
 
 export type Ejemplo = {
   cliente: string;
-  proyecto: string;
+  ubicacion?: string;
+  proyecto?: string;
   m2?: string;
   imagenes?: string[];
 };
@@ -112,20 +113,20 @@ export const EJEMPLOS_VIVIENDAS: Ejemplo[] = [
   { cliente: "Finca Villa Josefina", proyecto: "Vivienda familiar y estudio", m2: "90 m² casa · 40 m² torre", imagenes: fotos("finca-villa-josefina", ["03", "01", "02", "11", "13", "15"]) },
 ];
 
-// Relevado de Catalogo-Corporativos.pdf
+// Nombres y ubicaciones definidos por el cliente (oct-2026).
 export const EJEMPLOS_CORPORATIVOS: Ejemplo[] = [
-  { cliente: "Pastelería Gladys", proyecto: "Local comercial, producción y oficinas", m2: "940 m²", imagenes: fotos("gladys", ["02", "01", "03", "04", "05", "06", "07", "08", "09"]) },
-  // Las fotos "BcoER" llevan la marca del Banco Entre Ríos: van con BERSA.
-  { cliente: "BERSA", proyecto: "Refacción de sucursales Federal y Concordia", imagenes: fotos("bersa", ["01", "02", "03", "04"]) },
-  { cliente: "Banco Macro", proyecto: "Sucursal bancaria", m2: "200 m²" },
-  { cliente: "Nation", proyecto: "Concesionaria RAM y Jeep", m2: "1.500 m²", imagenes: fotos("nation", ["02", "01", "03"]) },
-  { cliente: "FIAT", proyecto: "Concesionaria — entrega 0km, service y taller", m2: "2.400 m²", imagenes: fotos("fiat", ["01", "03b", "03", "04", "05"]) },
-  { cliente: "Tzará", proyecto: "Refacción de local comercial", m2: "200 m²" },
+  { cliente: "Jeep", ubicacion: "Santa Fe", imagenes: fotos("jeep-santa-fe", ["02", "01", "03"]) },
+  { cliente: "Nation", ubicacion: "Reconquista", imagenes: fotos("nation-reconquista", ["01", "03b", "03", "04", "05"]) },
+  { cliente: "Gladys Pastelería", ubicacion: "Colastiné", proyecto: "Local comercial, producción y oficinas", m2: "940 m²", imagenes: fotos("gladys", ["02", "01", "03", "04", "05", "06", "07", "08", "09"]) },
+  { cliente: "Banco de Entre Ríos", ubicacion: "Concordia", proyecto: "Refacción de sucursal", imagenes: fotos("banco-entre-rios", ["01", "02", "03", "04"]) },
+  { cliente: "Paula Cahen D'Anvers", ubicacion: "Ribera Shopping", proyecto: "Remodelación de local comercial", m2: "47 m²", imagenes: fotos("paula-cahen-danvers", ["01", "02", "03", "04", "05"]) },
+  { cliente: "Aberturas San José", ubicacion: "Santa Fe", imagenes: fotos("aberturas-san-jose", ["01", "02", "03", "04", "05"]) },
 ];
 
 export const CATALOGOS = {
   viviendas: "/catalogos/catalogo-viviendas-particulares.pdf",
   corporativos: "/catalogos/catalogo-obras-corporativas.pdf",
+  equipamiento: "/catalogos/catalogo-equipamiento.pdf",
 };
 
 // El wireframe original nombraba los prototipos Domu/Modu/Lito/Corner; el
@@ -162,10 +163,12 @@ export const OFICINAS = [
 // Secciones del sitio (single-page). El orden acá es el orden en pantalla
 // y el orden del nav — no reordenar sin que lo pida el wireframe.
 export const SECCIONES = [
-  { id: "empresa", label: "La Empresa" },
-  { id: "construccion-en-seco", label: "Construcción en Seco" },
-  { id: "servicios", label: "Servicios" },
-  { id: "arquitectura", label: "Arquitectura" },
-  { id: "reconocimientos", label: "Reconocimientos" },
-  { id: "contacto", label: "Contacto" },
-];
+  { id: "empresa", numero: "01", label: "La empresa", bajada: "Experiencia, conocimiento y compromiso en cada proyecto." },
+  { id: "construccion-en-seco", numero: "02", label: "Construcción en seco", bajada: "Eficiencia constructiva. Precisión en cada detalle." },
+  { id: "servicios", numero: "03", label: "Servicios", bajada: "Soluciones técnicas que impulsan cada proyecto." },
+  { id: "arquitectura", numero: "04", label: "Arquitectura", bajada: "Diseño, técnica y funcionalidad en equilibrio." },
+  { id: "reconocimientos", numero: "05", label: "Reconocimientos", bajada: "Una trayectoria respaldada por proyectos y confianza." },
+  { id: "contacto", numero: "06", label: "Contacto", bajada: "Hablemos de tu próximo proyecto." },
+] as const;
+
+export type SeccionId = (typeof SECCIONES)[number]["id"];

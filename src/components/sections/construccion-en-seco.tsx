@@ -2,17 +2,18 @@ import Image from "next/image";
 import { AspectRatio } from "@/components/ui/aspect-ratio";
 import { AccentMark } from "@/components/accent-mark";
 import { CONSTRUCCION_EN_SECO } from "@/content/site-content";
+import { SectionHeader } from "@/components/section-header";
 
 export function ConstruccionEnSecoSection() {
   return (
     <section id="construccion-en-seco" className="scroll-mt-20 border-t border-line">
       <div className="mx-auto grid max-w-[1440px] gap-10 px-6 py-16 md:grid-cols-2 md:gap-16 md:px-10 md:py-20">
         <div className="flex flex-col justify-center">
-          <span className="font-mono text-xs text-ink-soft">02.</span>
-          <h2 className="mt-3 font-heading text-[clamp(1.75rem,3.5vw,2.75rem)] leading-[1.1] font-normal text-balance">
+          <SectionHeader id="construccion-en-seco" />
+          <h3 className="mt-10 font-heading text-sm font-semibold tracking-[0.02em] uppercase">
             Qué es la Construcción en Seco
-          </h2>
-          <p className="mt-6 text-ink-soft">{CONSTRUCCION_EN_SECO.queEs}</p>
+          </h3>
+          <p className="mt-4 text-ink-soft">{CONSTRUCCION_EN_SECO.queEs}</p>
         </div>
 
         <div className="relative">

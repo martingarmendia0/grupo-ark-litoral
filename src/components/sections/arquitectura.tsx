@@ -1,6 +1,7 @@
 import { Download } from "lucide-react";
 import { PlaceholderImage } from "@/components/placeholder-image";
 import { Slideshow } from "@/components/slideshow";
+import { SectionHeader } from "@/components/section-header";
 import {
   ETAPAS_PROYECTO,
   EJEMPLOS_VIVIENDAS,
@@ -13,12 +14,15 @@ function EjemploCard({ e, i }: { e: Ejemplo; i: number }) {
   return (
     <div>
       {e.imagenes?.length ? (
-        <Slideshow images={e.imagenes} alt={`${e.cliente} — ${e.proyecto}`} offset={i * 1500} />
+        <Slideshow images={e.imagenes} alt={[e.cliente, e.ubicacion, e.proyecto].filter(Boolean).join(" — ")} offset={i * 1500} />
       ) : (
         <PlaceholderImage label={`Foto de obra — ${e.cliente}`} ratio={4 / 3} />
       )}
-      <h4 className="mt-3 font-heading text-base font-semibold">{e.cliente}</h4>
-      <p className="text-sm text-ink-soft">{e.proyecto}</p>
+      <h4 className="mt-3 font-heading text-base font-semibold">
+        {e.cliente}
+        {e.ubicacion && <span className="font-normal text-ink-soft"> — {e.ubicacion}</span>}
+      </h4>
+      {e.proyecto && <p className="text-sm text-ink-soft">{e.proyecto}</p>}
       {e.m2 && (
         <p className="mt-1 font-mono text-[11px] tracking-[0.04em] text-ink-soft uppercase">
           {e.m2}
@@ -28,14 +32,20 @@ function EjemploCard({ e, i }: { e: Ejemplo; i: number }) {
   );
 }
 
-function DescargarCatalogo({ href }: { href: string }) {
+function DescargarCatalogo({
+  href,
+  children = "Descargar catálogo",
+}: {
+  href: string;
+  children?: React.ReactNode;
+}) {
   return (
     <a
       href={href}
       download
       className="inline-flex w-fit items-center gap-2 border-b border-ink pb-1 font-mono text-xs tracking-[0.1em] uppercase"
     >
-      Descargar catálogo
+      {children}
       <Download className="size-3.5" />
     </a>
   );
@@ -45,10 +55,7 @@ export function ArquitecturaSection() {
   return (
     <section id="arquitectura" className="scroll-mt-20 border-t border-line">
       <div className="mx-auto max-w-[1440px] px-6 py-16 md:px-10 md:py-20">
-        <span className="font-mono text-xs text-ink-soft">04.</span>
-        <h2 className="mt-3 font-heading text-[clamp(1.75rem,3.5vw,2.75rem)] font-normal">
-          Arquitectura
-        </h2>
+        <SectionHeader id="arquitectura" />
 
         {/* Proyecto: las dos etapas, de la idea a la obra */}
         <div className="mt-10 grid gap-8 md:grid-cols-2 md:gap-16">
@@ -91,7 +98,12 @@ export function ArquitecturaSection() {
                 Obras Corporativas
               </h3>
             </a>
-            <DescargarCatalogo href={CATALOGOS.corporativos} />
+            <div className="flex flex-wrap gap-x-8 gap-y-3">
+              <DescargarCatalogo href={CATALOGOS.corporativos} />
+              <DescargarCatalogo href={CATALOGOS.equipamiento}>
+                Ver catálogo de equipamiento
+              </DescargarCatalogo>
+            </div>
           </div>
           <div className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
             {EJEMPLOS_CORPORATIVOS.map((e, i) => (
