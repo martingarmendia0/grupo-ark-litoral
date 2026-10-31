@@ -2,19 +2,19 @@ import { ArrowRight } from "lucide-react";
 
 const PILLARS = [
   {
-    n: "04.",
+    n: "01",
     title: "Arquitectura",
     body: "Diseñamos espacios pensados para las personas y su contexto.",
     href: "#arquitectura",
   },
   {
-    n: "03.",
+    n: "02",
     title: "Ingeniería de Proyecto",
     body: "Desarrollamos soluciones técnicas eficientes y sustentables.",
     href: "#servicios",
   },
   {
-    n: "03.",
+    n: "03",
     title: "Comunicación Visual",
     body: "Creamos sistemas visuales que potencian e identifican cada obra.",
     href: "#servicios",
