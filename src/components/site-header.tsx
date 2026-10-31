@@ -50,6 +50,7 @@ export function SiteHeader({ logo }: { logo?: SanityImageSource | null }) {
               href={`#${s.id}`}
               className="text-ink-soft transition-colors hover:text-ink"
             >
+              <span className="mr-1.5 text-ink-soft/70">{s.numero}.</span>
               {s.label}
             </a>
           ))}
@@ -78,6 +79,7 @@ export function SiteHeader({ logo }: { logo?: SanityImageSource | null }) {
                   onClick={() => setOpen(false)}
                   className="border-b border-line py-4 font-mono text-sm tracking-[0.08em] uppercase text-ink"
                 >
+                  <span className="mr-1.5 text-ink-soft/70">{s.numero}.</span>
                   {s.label}
                 </a>
               ))}
