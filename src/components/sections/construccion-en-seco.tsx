@@ -6,7 +6,7 @@ import { SectionHeader } from "@/components/section-header";
 
 export function ConstruccionEnSecoSection() {
   return (
-    <section id="construccion-en-seco" className="scroll-mt-20 border-t border-line">
+    <section id="construccion-en-seco" className="scroll-mt-20 border-t border-line bg-paper-alt">
       <div className="mx-auto grid max-w-[1440px] gap-10 px-6 py-16 md:grid-cols-2 md:gap-16 md:px-10 md:py-20">
         <div className="flex flex-col justify-center">
           <SectionHeader id="construccion-en-seco" />
@@ -35,10 +35,18 @@ export function ConstruccionEnSecoSection() {
           <h3 className="font-heading text-sm font-semibold tracking-[0.02em] uppercase">
             Ventajas frente a la Construcción Tradicional
           </h3>
-          <ul className="mt-6 grid gap-x-8 gap-y-4 md:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-8 grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
             {CONSTRUCCION_EN_SECO.ventajas.map((v) => (
-              <li key={v} className="border-t border-line pt-4 text-sm text-ink-soft">
-                {v}
+              <li key={v.texto} className="flex items-start gap-4 text-sm text-ink-soft">
+                <Image
+                  src={v.icono}
+                  alt=""
+                  aria-hidden
+                  width={36}
+                  height={36}
+                  className="shrink-0 mix-blend-multiply"
+                />
+                <span className="pt-1">{v.texto}</span>
               </li>
             ))}
           </ul>

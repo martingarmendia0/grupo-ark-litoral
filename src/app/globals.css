@@ -12,6 +12,7 @@
   --color-ink: var(--ink);
   --color-ink-soft: var(--ink-soft);
   --color-paper: var(--paper);
+  --color-paper-alt: var(--paper-alt);
   --color-line: var(--line);
   --font-sans: var(--font-heading);
   --font-mono: var(--font-mono);
@@ -57,6 +58,7 @@
 :root {
   /* Grupo Ark — muestreado del comp de la diseñadora (uxui-arc.jpeg) */
   --paper: #faf9f6;
+  --paper-alt: #f0eeea;
   --ink: #1c1c1c;
   --ink-soft: #6b6b68;
   --line: #dedad2;

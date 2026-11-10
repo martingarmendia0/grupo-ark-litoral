@@ -76,7 +76,7 @@ export function SiteHeader({ logo }: { logo?: SanityImageSource | null }) {
                   key={s.id}
                   href={`#${s.id}`}
                   onClick={() => setOpen(false)}
-                  className="border-b border-line py-4 font-mono text-sm tracking-[0.08em] uppercase text-ink"
+                  className="border-b border-line py-5 font-mono text-lg tracking-[0.06em] uppercase text-ink"
                 >
                   {s.label}
                 </a>

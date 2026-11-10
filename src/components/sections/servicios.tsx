@@ -16,8 +16,8 @@ export function ServiciosSection() {
                 src={s.icono}
                 alt=""
                 aria-hidden
-                width={48}
-                height={48}
+                width={36}
+                height={36}
                 className="mix-blend-multiply"
               />
               <h3 className="mt-4 whitespace-pre-line font-heading text-base font-semibold">

@@ -29,20 +29,25 @@ export function SiteFooter() {
             </div>
           </div>
 
-          <div className="flex items-center gap-3 font-mono text-[11px] tracking-[0.08em] uppercase">
+          <div className="flex items-center gap-3">
             <Link
-              href="https://instagram.com"
+              href="https://www.instagram.com/grupoarklitoral/"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="Instagram"
               className="flex size-9 items-center justify-center border border-line text-ink-soft transition-colors hover:border-ink hover:text-ink"
             >
-              IG
+              <svg viewBox="0 0 24 24" className="size-[18px]" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg>
             </Link>
             <Link
-              href="https://linkedin.com"
+              // TODO: falta la URL de LinkedIn de Grupo Ark.
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="LinkedIn"
               className="flex size-9 items-center justify-center border border-line text-ink-soft transition-colors hover:border-ink hover:text-ink"
             >
-              LI
+              <svg viewBox="0 0 24 24" className="size-[18px]" fill="currentColor" aria-hidden><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C21.6 8.65 22 11.2 22 14.5V21h-4v-5.8c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1V21h-4V9Z" /></svg>
             </Link>
           </div>
         </div>

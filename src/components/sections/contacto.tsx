@@ -3,7 +3,7 @@ import { SectionHeader } from "@/components/section-header";
 
 export function ContactoSection() {
   return (
-    <section id="contacto" className="scroll-mt-20 border-t border-line">
+    <section id="contacto" className="scroll-mt-20 border-t border-line bg-paper-alt">
       <div className="mx-auto max-w-[1440px] px-6 py-16 md:px-10 md:py-20">
         <SectionHeader id="contacto" />
 

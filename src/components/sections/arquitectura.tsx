@@ -53,7 +53,7 @@ function DescargarCatalogo({
 
 export function ArquitecturaSection() {
   return (
-    <section id="arquitectura" className="scroll-mt-20 border-t border-line">
+    <section id="arquitectura" className="scroll-mt-20 border-t border-line bg-paper-alt">
       <div className="mx-auto max-w-[1440px] px-6 py-16 md:px-10 md:py-20">
         <SectionHeader id="arquitectura" />
 

@@ -26,8 +26,7 @@ export const EMPRESA = {
 export const EQUIPO = [
   { area: "Titular", nombres: ["Arq. Javier Puerto"] },
   { area: "Gerente", nombres: ["Arq. Xiomara Gazze"] },
-  { area: "Oficina Técnica", nombres: ["Arq. Victoria Guberman", "Arq. Mauro Yardín"] },
-  { area: "Arkitekctur", nombres: ["Arq. Belén Espinosa", "David Ramírez"] },
+  { area: "Oficina Técnica", nombres: ["Arq. Victoria Guberman", "Arq. Mauro Yardín", "Arq. M. Belén Espinosa"] },
   { area: "Diseño Gráfico", nombres: ["LDCV Adela Rezza"] },
   { area: "Administración", nombres: ["Vanina Presutti"] },
 ];
@@ -36,15 +35,12 @@ export const CONSTRUCCION_EN_SECO = {
   queEs:
     "La construcción en seco es un sistema constructivo que se apoya en la utilización de componentes previamente diseñadas que se ensamblan entre sí: estructuras metálicas pesadas, placas de rigidización, aislaciones, paneles (Steel Frame), estructura metálica liviana, placas y tabiques (Drywall); sin recurrir a los procesos húmedos tradicionales propios de la construcción convencional. Este sistema permite un control mucho mayor del proceso y una ejecución más precisa desde el primer momento. Esto se traduce en obras notablemente más limpias, con menos polvo, menos residuos y una intervención mucho más ordenada.",
   ventajas: [
-    "Mejor previsión de costos gracias a materiales estandarizados",
-    "Etapas de obra más claras, organizadas y eficientes",
-    "Reducción de los tiempos de ejecución",
-    "Mayor resistencia térmica",
-    "Menor impacto ambiental, reducción de huella de carbono durante todo el ciclo de producción",
-    "Posibilidad de desarrollar distintas etapas de la obra en simultáneo",
-    "Aceleración de los plazos sin comprometer la calidad",
-    "Finalización de las obras en tiempos significativamente menores que los sistemas tradicionales",
-    "Solución ágil, eficiente y sustentable",
+    { texto: "Mayor previsibilidad de costos gracias a materiales y procesos estandarizados", icono: "/img/iconos/ventajas/01.jpg" },
+    { texto: "Reducción de los tiempos de ejecución", icono: "/img/iconos/ventajas/02.jpg" },
+    { texto: "Mayor eficiencia térmica", icono: "/img/iconos/ventajas/03.jpg" },
+    { texto: "Etapas de obra más claras, organizadas y eficientes", icono: "/img/iconos/ventajas/04.jpg" },
+    { texto: "Menor impacto ambiental, con reducción de la huella de carbono", icono: "/img/iconos/ventajas/05.jpg" },
+    { texto: "Posibilidad de ejecutar distintas etapas de la obra en simultáneo", icono: "/img/iconos/ventajas/06.jpg" },
   ],
 };
 
@@ -108,19 +104,19 @@ const fotos = (slug: string, nums: string[]) =>
 
 // Relevado de Catalogo-Particulares.pdf
 export const EJEMPLOS_VIVIENDAS: Ejemplo[] = [
-  { cliente: "Casa R", proyecto: "Vivienda familiar", m2: "197 m² casa · 61 m² galería", imagenes: fotos("casa-r", ["01", "02", "03", "04"]) },
+  { cliente: "LC67", proyecto: "Ampliación de vivienda familiar", imagenes: fotos("casa-r", ["01", "02", "03", "04"]) },
   { cliente: "SM39", proyecto: "Redistribución de espacios, pisos y mobiliario a medida", m2: "60 m²", imagenes: fotos("sm39", ["01", "02", "03", "04"]) },
-  { cliente: "Finca Villa Josefina", proyecto: "Vivienda familiar y estudio", m2: "90 m² casa · 40 m² torre", imagenes: fotos("finca-villa-josefina", ["03", "01", "02", "11", "13", "15"]) },
+  { cliente: "Finca Villa Josefina", proyecto: "Vivienda particular y estudio", m2: "90 m² casa · 40 m² torre", imagenes: fotos("finca-villa-josefina", ["03", "01", "02", "11", "13", "15"]) },
 ];
 
 // Nombres y ubicaciones definidos por el cliente (oct-2026).
 export const EJEMPLOS_CORPORATIVOS: Ejemplo[] = [
-  { cliente: "Jeep", ubicacion: "Santa Fe", imagenes: fotos("jeep-santa-fe", ["02", "01", "03"]) },
-  { cliente: "Nation", ubicacion: "Reconquista", imagenes: fotos("nation-reconquista", ["01", "03b", "03", "04", "05"]) },
+  { cliente: "Jeep", ubicacion: "Santa Fe", proyecto: "Nueva concesionaria de autos", imagenes: fotos("jeep-santa-fe", ["02", "01", "03"]) },
+  { cliente: "Nation", ubicacion: "Reconquista", proyecto: "Nueva concesionaria de autos", imagenes: fotos("nation-reconquista", ["01", "03b", "03", "04", "05"]) },
   { cliente: "Gladys Pastelería", ubicacion: "Colastiné", proyecto: "Local comercial, producción y oficinas", m2: "940 m²", imagenes: fotos("gladys", ["02", "01", "03", "04", "05", "06", "07", "08", "09"]) },
-  { cliente: "Banco de Entre Ríos", ubicacion: "Concordia", proyecto: "Refacción de sucursal", imagenes: fotos("banco-entre-rios", ["01", "02", "03", "04"]) },
+  { cliente: "Banco de Entre Ríos", ubicacion: "Concordia", proyecto: "Remodelación de sucursal", imagenes: fotos("banco-entre-rios", ["01", "02", "03", "04"]) },
   { cliente: "Paula Cahen D'Anvers", ubicacion: "Ribera Shopping", proyecto: "Remodelación de local comercial", m2: "47 m²", imagenes: fotos("paula-cahen-danvers", ["01", "02", "03", "04", "05"]) },
-  { cliente: "Aberturas San José", ubicacion: "Santa Fe", imagenes: fotos("aberturas-san-jose", ["01", "02", "03", "04", "05"]) },
+  { cliente: "Aberturas San José", ubicacion: "Santa Fe", proyecto: "Ampliación de fábrica de aberturas, depósito de materiales y oficinas comerciales", imagenes: fotos("aberturas-san-jose", ["01", "02", "03", "04", "05"]) },
 ];
 
 export const CATALOGOS = {
