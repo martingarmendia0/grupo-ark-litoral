@@ -168,3 +168,6 @@ export const SECCIONES = [
 ] as const;
 
 export type SeccionId = (typeof SECCIONES)[number]["id"];
+
+// WhatsApp de Ark: botón flotante y formulario de contacto.
+export const WHATSAPP = "543425170663";

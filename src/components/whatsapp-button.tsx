@@ -1,14 +1,10 @@
 import Link from "next/link";
+import { WHATSAPP } from "@/content/site-content";
 
-// Requisito confirmado con el cliente: botón fijo, siempre visible, en
-// todas las páginas — resuelve el hallazgo crítico del diagnóstico (cero
-// contacto directo pese a mostrar teléfonos como texto plano).
-// TODO: confirmar número real de WhatsApp Business antes de publicar —
-// por ahora usa el mismo placeholder que el resto del footer.
 export function WhatsappButton() {
   return (
     <Link
-      href="https://wa.me/543421234567"
+      href={`https://wa.me/${WHATSAPP}`}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Hablar por WhatsApp"
